@@ -41,10 +41,6 @@ app.use("/api/v1/products",ProductRouter)
 app.use("/api/v1/orders",OrderRouter)
 app.use("/api/v1/chat",ChatRouter)
 
-app.listen(PORT, () => {
-    console.log(`Server is running on http://localhost:${PORT}`);
-});
-
 mongoose.connect(MONGO_URL, {
     dbName: "food_customize_db_mongo"
 })
